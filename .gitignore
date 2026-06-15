@@ -1,0 +1,44 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Dependency directories
+node_modules/
+vendor/
+.venv/
+venv/
+env/
+
+# Build and coverage output
+dist/
+build/
+coverage/
+out/
+target/
+
+# Caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local tooling
+.tmp/
+tmp/
+.codex-log/
+codex-output.md
