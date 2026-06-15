@@ -1,45 +1,45 @@
 # cwtest-daletapi
 
-Minimal project scaffold for the `cwtest-daletapi` repository.
+Local-first MVP for retrieving Dalet Pyramid data through a chat-style
+interface.
 
-## Overview
+## Setup
 
-This repository is intended for Dalet API related work. Add the service description,
-runtime requirements, setup steps, and API usage notes here as the project develops.
-
-## Getting Started
-
-Document the local setup once the implementation stack is chosen.
+Create local configuration:
 
 ```sh
-# Example:
-# install dependencies
-# run tests
-# start the application
+cp .env.example .env
+```
+
+Edit `.env` and set your Dalet API key plus local app password.
+
+Start the app with Docker:
+
+```sh
+docker compose up --build
+```
+
+Open:
+
+```text
+http://localhost:3000
+```
+
+Backend health check:
+
+```text
+http://localhost:8000/health
 ```
 
 ## Project Structure
 
 ```text
-.
-├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   └── pull_request_template.md
-├── .gitignore
-├── CONTRIBUTING.md
-├── LICENSE
-├── README.md
-└── SECURITY.md
+backend/    FastAPI app
+frontend/   Next.js app
+scripts/    start and stop scripts
+docs/       planning and project documentation
 ```
 
-## Contributing
+## Documentation
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Security
-
-See [SECURITY.md](SECURITY.md).
-
-## License
-
-This project is licensed under the MIT License. See [LICENSE](LICENSE).
+See [docs/PLANNING.md](docs/PLANNING.md).

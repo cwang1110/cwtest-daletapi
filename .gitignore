@@ -20,6 +20,8 @@ build/
 coverage/
 out/
 target/
+.next/
+data/
 
 # Caches
 .cache/
